@@ -36,7 +36,6 @@ angular-tag-cloud > span.w1 { font-size: 100%; }
 /* colors */
 angular-tag-cloud > a { color: inherit; }
 angular-tag-cloud > a:hover { color: #0df; }
-angular-tag-cloud > a:hover { color: #0cf; }
 angular-tag-cloud > span.w10 { color: #0cf; }
 angular-tag-cloud > span.w9 { color: #0cf; }
 angular-tag-cloud > span.w8 { color: #0cf; }
