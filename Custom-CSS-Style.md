@@ -1,3 +1,5 @@
+![TagCloud][logo2]
+
 You can adjust the css style of the tag cloud.
 Just add a (new) CSS file and add it to your parents-containers metadata:
 
@@ -12,38 +14,43 @@ The file `my.component.css` could look like that:
 
 ```css
 /* General Layout */
-angular-tag-cloud {
-  font-family: "Helvetica", "Arial", sans-serif;
-  font-size: 10px;
+@import url('https://fonts.googleapis.com/css?family=Amatic+SC');
+
+angular-tag-cloud.custom-css {
+  font-family: 'Amatic SC';
+  font-size: 12px;
+  background: #2C2C2C url("../assets/blackboard.jpg") no-repeat;
+  background-size: 100% auto;
 }
 
 /* no decoration for links */
-angular-tag-cloud > span > a {
+angular-tag-cloud.custom-css > span > a {
   text-decoration: none;
 }
  /* font sizes */
-angular-tag-cloud > span.w10 { font-size: 550%; }
-angular-tag-cloud > span.w9 { font-size: 500%; }
-angular-tag-cloud > span.w8 { font-size: 450%; }
-angular-tag-cloud > span.w7 { font-size: 400%; }
-angular-tag-cloud > span.w6 { font-size: 350%; }
-angular-tag-cloud > span.w5 { font-size: 300%; }
-angular-tag-cloud > span.w4 { font-size: 250%; }
-angular-tag-cloud > span.w3 { font-size: 200%; }
-angular-tag-cloud > span.w2 { font-size: 150%; }
-angular-tag-cloud > span.w1 { font-size: 100%; }
+angular-tag-cloud.custom-css > span.w10 { font-size: 550%; }
+angular-tag-cloud.custom-css > span.w9  { font-size: 500%; }
+angular-tag-cloud.custom-css > span.w8  { font-size: 450%; }
+angular-tag-cloud.custom-css > span.w7  { font-size: 400%; }
+angular-tag-cloud.custom-css > span.w6  { font-size: 350%; }
+angular-tag-cloud.custom-css > span.w5  { font-size: 300%; }
+angular-tag-cloud.custom-css > span.w4  { font-size: 250%; }
+angular-tag-cloud.custom-css > span.w3  { font-size: 200%; }
+angular-tag-cloud.custom-css > span.w2  { font-size: 150%; }
+angular-tag-cloud.custom-css > span.w1  { font-size: 100%; }
 
 /* colors */
-angular-tag-cloud > a { color: inherit; }
-angular-tag-cloud > a:hover { color: #0df; }
-angular-tag-cloud > span.w10 { color: #0cf; }
-angular-tag-cloud > span.w9 { color: #0cf; }
-angular-tag-cloud > span.w8 { color: #0cf; }
-angular-tag-cloud > span.w7 { color: #39d; }
-angular-tag-cloud > span.w6 { color: #90c5f0; }
-angular-tag-cloud > span.w5 { color: #90a0dd; }
-angular-tag-cloud > span.w4 { color: #90c5f0; }
-angular-tag-cloud > span.w3 { color: #a0ddff; }
-angular-tag-cloud > span.w2 { color: #99ccee; }
-angular-tag-cloud > span.w1 { color: #aab5f0; }
+angular-tag-cloud.custom-css > a        { color: inherit; }
+angular-tag-cloud.custom-css > a:hover  { color: rgb(255, 255, 255); }
+angular-tag-cloud.custom-css > span.w10 { color: #0cf; }
+angular-tag-cloud.custom-css > span.w9  { color: #fff; }
+angular-tag-cloud.custom-css > span.w8  { color: rgb(255, 0, 195); }
+angular-tag-cloud.custom-css > span.w7  { color: rgb(36, 154, 116); }
+angular-tag-cloud.custom-css > span.w6  { color: #e8f090; }
+angular-tag-cloud.custom-css > span.w5  { color: #c3dd90; }
+angular-tag-cloud.custom-css > span.w4  { color: #f09090; }
+angular-tag-cloud.custom-css > span.w3  { color: #f2ea10; }
+angular-tag-cloud.custom-css > span.w2  { color: #ee99e7; }
+angular-tag-cloud.custom-css > span.w1  { color: #18cb42; }
 ```
+[logo2]: https://github.com/d-koppenhagen/angular-tag-cloud-module/raw/master/assets/tag-cloud2.png "TagCloud with custom Style"
