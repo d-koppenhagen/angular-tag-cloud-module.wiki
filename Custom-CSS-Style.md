@@ -14,43 +14,41 @@ The file `my.component.css` could look like that:
 
 ```css
 /* General Layout */
-@import url('https://fonts.googleapis.com/css?family=Amatic+SC');
-
-angular-tag-cloud ::ng-deep {
-  font-family: 'Amatic SC';
-  font-size: 12px;
-  background: #2C2C2C url("../assets/blackboard.jpg") no-repeat;
-  background-size: 100% auto;
+angular-tag-cloud.custom-css {
+  border: 8px solid black;
 }
 
 /* no decoration for links */
-angular-tag-cloud.custom-css ::ng-deep span > a {
+::ng-deep angular-tag-cloud.custom-css a {
   text-decoration: none;
+  color: inherit;
 }
- /* font sizes */
-angular-tag-cloud.custom-css ::ng-deep span.w10 { font-size: 550%; }
-angular-tag-cloud.custom-css ::ng-deep span.w9  { font-size: 500%; }
-angular-tag-cloud.custom-css ::ng-deep span.w8  { font-size: 450%; }
-angular-tag-cloud.custom-css ::ng-deep span.w7  { font-size: 400%; }
-angular-tag-cloud.custom-css ::ng-deep span.w6  { font-size: 350%; }
-angular-tag-cloud.custom-css ::ng-deep span.w5  { font-size: 300%; }
-angular-tag-cloud.custom-css ::ng-deep span.w4  { font-size: 250%; }
-angular-tag-cloud.custom-css ::ng-deep span.w3  { font-size: 200%; }
-angular-tag-cloud.custom-css ::ng-deep span.w2  { font-size: 150%; }
-angular-tag-cloud.custom-css ::ng-deep span.w1  { font-size: 100%; }
+::ng-deep angular-tag-cloud.custom-css a:hover {
+  color: rgb(255, 255, 255);
+}
+
+/* font sizes */
+::ng-deep angular-tag-cloud.custom-css span.w10 { font-size: 380%; }
+::ng-deep angular-tag-cloud.custom-css span.w9 { font-size: 330%; }
+::ng-deep angular-tag-cloud.custom-css span.w8 { font-size: 280%; }
+::ng-deep angular-tag-cloud.custom-css span.w7 { font-size: 240%; }
+::ng-deep angular-tag-cloud.custom-css span.w6 { font-size: 210%; }
+::ng-deep angular-tag-cloud.custom-css span.w5 { font-size: 180%; }
+::ng-deep angular-tag-cloud.custom-css span.w4 { font-size: 160%; }
+::ng-deep angular-tag-cloud.custom-css span.w3 { font-size: 140%; }
+::ng-deep angular-tag-cloud.custom-css span.w2 { font-size: 120%; }
+::ng-deep angular-tag-cloud.custom-css span.w1 { font-size: 100%; }
 
 /* colors */
-angular-tag-cloud.custom-css ::ng-deep a        { color: inherit; }
-angular-tag-cloud.custom-css ::ng-deep a:hover  { color: rgb(255, 255, 255); }
-angular-tag-cloud.custom-css ::ng-deep span.w10 { color: #0cf; }
-angular-tag-cloud.custom-css ::ng-deep span.w9  { color: #fff; }
-angular-tag-cloud.custom-css ::ng-deep span.w8  { color: rgb(255, 0, 195); }
-angular-tag-cloud.custom-css ::ng-deep span.w7  { color: rgb(36, 154, 116); }
-angular-tag-cloud.custom-css ::ng-deep span.w6  { color: #e8f090; }
-angular-tag-cloud.custom-css ::ng-deep span.w5  { color: #c3dd90; }
-angular-tag-cloud.custom-css ::ng-deep span.w4  { color: #f09090; }
-angular-tag-cloud.custom-css ::ng-deep span.w3  { color: #f2ea10; }
-angular-tag-cloud.custom-css ::ng-deep span.w2  { color: #ee99e7; }
-angular-tag-cloud.custom-css ::ng-deep span.w1  { color: #18cb42; }
+::ng-deep angular-tag-cloud.custom-css span.w10 { color: #0cf; }
+::ng-deep angular-tag-cloud.custom-css span.w9 { color: #fff; }
+::ng-deep angular-tag-cloud.custom-css span.w8 { color: rgb(255, 0, 195); }
+::ng-deep angular-tag-cloud.custom-css span.w7 { color: rgb(36, 154, 116); }
+::ng-deep angular-tag-cloud.custom-css span.w6 { color: #e8f090; }
+::ng-deep angular-tag-cloud.custom-css span.w5 { color: #c3dd90; }
+::ng-deep angular-tag-cloud.custom-css span.w4 { color: #f09090; }
+::ng-deep angular-tag-cloud.custom-css span.w3 { color: #f2ea10; }
+::ng-deep angular-tag-cloud.custom-css span.w2 { color: #ee99e7; }
+::ng-deep angular-tag-cloud.custom-css span.w1 { color: #18cb42; }
 ```
 [logo2]: https://github.com/d-koppenhagen/angular-tag-cloud-module/raw/master/assets/tag-cloud2.png "TagCloud with custom Style"
