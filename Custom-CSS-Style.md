@@ -38,6 +38,9 @@ angular-tag-cloud.custom-css {
 ::ng-deep angular-tag-cloud.custom-css span.w3 { font-size: 140%; }
 ::ng-deep angular-tag-cloud.custom-css span.w2 { font-size: 120%; }
 ::ng-deep angular-tag-cloud.custom-css span.w1 { font-size: 100%; }
+::ng-deep angular-tag-cloud.custom-css .tooltiptext {
+  font-size: 12px;
+}
 
 /* colors */
 ::ng-deep angular-tag-cloud.custom-css span.w10 { color: #0cf; }
